@@ -609,6 +609,9 @@
     .pl-sessions__tab--soon span { border-color: var(--pl-line); color: var(--pl-muted); }
     .pl-sessions__tab--soon:hover { color: var(--pl-muted); border-color: var(--pl-line); }
     .pl-sessions__tab small { font-size: 0.68rem; letter-spacing: 0.14em; opacity: 0.85; }
+    .pl-newsession { margin-top: 26px; display: inline-flex; align-items: center; gap: 12px; border: 1px solid var(--pl-gold-line); background: var(--pl-gold-soft); padding: 12px 18px; color: #fff; text-decoration: none; font-size: 1rem; }
+    .pl-newsession strong { color: var(--pl-gold); font-family: var(--font-heading); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; }
+    .pl-newsession:hover { border-color: var(--pl-gold); }
     .pl-nav__inner.has-more-r { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 64px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 64px), transparent); }
     .pl-nav__inner.has-more-l { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 64px), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 64px), transparent); }
     .pl-nav__inner.has-more-l.has-more-r { -webkit-mask-image: linear-gradient(to right, transparent, #000 64px, #000 calc(100% - 64px), transparent); mask-image: linear-gradient(to right, transparent, #000 64px, #000 calc(100% - 64px), transparent); }
@@ -688,7 +691,7 @@
         <div class="pl-sessions__inner" role="navigation" aria-label="Sessions">
           <a class="pl-sessions__tab" href="/grow-paddle-for-life"><span>1</span>What we paddle for</a>
           <a class="pl-sessions__tab is-current" href="/grow-paddle-for-life-session-two" aria-current="page"><span>2</span>Noise in the boat</a>
-          <span class="pl-sessions__tab pl-sessions__tab--soon" aria-disabled="true"><span>3</span><small>Coming soon</small></span>
+          <a class="pl-sessions__tab" href="/grow-paddle-for-life-session-three"><span>3</span>Eyes in the boat</a>
           <span class="pl-sessions__tab pl-sessions__tab--soon" aria-disabled="true"><span>4</span><small>Coming soon</small></span>
         </div>
       </div>
@@ -742,6 +745,7 @@
             <div class="pl-progress__bar"><span id="plProgFill"></span></div>
             <a class="pl-dl pl-resume" id="plResume" href="#picked-up"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg><span id="plResumeTxt">Start with a quick look back</span></a>
           </div>
+          <a class="pl-newsession" href="/grow-paddle-for-life-session-three"><strong>New</strong> Session three, Eyes in the Boat, is up. Take a look &rarr;</a>
           <p class="pl-hero__meta">Tick off each section as you go, and this page will remember where you’re up to. <a class="pl-hero__jump" href="#myace">Short on time? Jump to your own ACE.</a> Anything you write here stays on your own device.</p>
         </div>
       </section>
@@ -1324,8 +1328,8 @@
           <div class="pl-arc">
             <div class="pl-arc__item pl-arc__item--done"><div class="pl-arc__n">1<span class="pl-arc__pill">Done</span></div><div class="pl-arc__t">What we paddle for</div><div class="pl-arc__d">What makes turning up worth it, and what competes with it.</div></div>
             <div class="pl-arc__item pl-arc__item--done"><div class="pl-arc__n">2<span class="pl-arc__pill">Done</span></div><div class="pl-arc__t">Noise in the boat</div><div class="pl-arc__d">Unhooking from the noise, ACE, and turning values into clear crew actions.</div></div>
-            <div class="pl-arc__item pl-arc__item--next"><div class="pl-arc__n">3<span class="pl-arc__pill pl-arc__pill--next">Next</span></div><div class="pl-arc__t">Session three</div><div class="pl-arc__d">Building on the crew actions and how we talk to each other when things slip.</div></div>
-            <div class="pl-arc__item"><div class="pl-arc__n">4</div><div class="pl-arc__t">Session four</div><div class="pl-arc__d">Taking it all onto the water for race day.</div></div>
+            <a class="pl-arc__item pl-arc__item--done" href="/grow-paddle-for-life-session-three" style="text-decoration:none;"><div class="pl-arc__n">3<span class="pl-arc__pill">Done</span></div><div class="pl-arc__t">Eyes in the boat</div><div class="pl-arc__d">Where attention goes, the supports that bring it back, mindfulness and visualisation. Open session three &rarr;</div></a>
+            <div class="pl-arc__item pl-arc__item--next"><div class="pl-arc__n">4<span class="pl-arc__pill pl-arc__pill--next">Next</span></div><div class="pl-arc__t">Session four</div><div class="pl-arc__d">Taking it all onto the water for race day.</div></div>
           </div>
 
           <div class="pl-land"><p>Kia mau ki te aka matua. <em>The wind will keep blowing.</em> Hold fast to what this crew stands for.</p></div>
